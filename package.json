@@ -1,0 +1,18 @@
+{
+  "name": "laboratorio_5_dom_multimedios",
+  "version": "1.0.0",
+  "description": "To-Do App con Vanilla JS y DOM Moderno",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "servor src index.html 1234 --reload",
+    "deploy": "gh-pages -d src"
+  },
+  "keywords": [],
+  "author": "Kener Sosa",
+  "license": "ISC",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "servor": "^4.0.2"
+  }
+}
